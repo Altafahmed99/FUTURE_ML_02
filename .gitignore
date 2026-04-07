@@ -1,0 +1,25 @@
+# Large data files (too big for GitHub)
+dataset/*.csv
+
+# Note: models/*.pkl files ARE included in the repo
+# so reviewers can run the app without retraining
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
